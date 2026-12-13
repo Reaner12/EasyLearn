@@ -1,2 +1,2 @@
-# EasyLearn
+# EduFlow
 # Aplikasi untuk (ganti) 
