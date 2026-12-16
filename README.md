@@ -1,10 +1,12 @@
 # EduFlow
 
 <img width='360' height='360' alt="Artboard 1" src="https://github.com/user-attachments/assets/33ede328-1afe-44d0-ab80-fb635a771b73" />
-
+<br>
+<br>
 
 EDUFLOW ialah aplikasi-GAMES untuk membantu hidup mahasiswa yang sudah menyedihkan menjadi lebih menyenangkan (sedikit)
-
+<br>
+<br>
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/09894cb1-6bd6-4558-9c4a-64287923c21d" />
 
 Currently in ALPHA-00Vrgl, Web ini mempunyai fitur:
@@ -14,9 +16,9 @@ Calender untuk melihat & membuat jadwal Kuliah setiap minggu (Mata Kuliah, Jadwa
 
 (WorkList) 
 Dapat membuat List untuk tugas mata kuliah dan mendapatkan notifikasi 3 hari sebelum deadline tugas
-
+<br>
 <img width="800" height="355" alt="DEMO-1" src="https://github.com/user-attachments/assets/706df7c9-f66b-435d-b394-becc06c486b7" />
-
+<br>
 (Students Tool Recomendation) 
 Rekomendasi alat untuk kebutuhan belajar mahasiswa 
 
