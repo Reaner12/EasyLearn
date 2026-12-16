@@ -28,7 +28,7 @@ Menghubungkan user dengan user lainnya, user yang telah terhubung dapat meng-sha
 (Other Features)
 Menambahkan Fitur Lain seperti mode gelap (dark mode), Menyesuaikan Notifikasi (dapat mematikan dan menyalakan Notifikasi seperti notifikasi pertemanan, Notifikasi Deadline, Notifikasi share tugas)
 
-<img alt="HAPPY-AGUMON" src="https://github.com/user-attachments/assets/527e7848-f291-4502-9138-3d0269dc2401" />  <img alt="TALK-AGUMON" src="https://github.com/user-attachments/assets/40655811-e70c-4956-9ae5-b0d5bd9b7d3c" />
+<img width='100' height='100' alt="HAPPY-AGUMON" src="https://github.com/user-attachments/assets/527e7848-f291-4502-9138-3d0269dc2401" />  <img width='100' height='100'  alt="TALK-AGUMON" src="https://github.com/user-attachments/assets/40655811-e70c-4956-9ae5-b0d5bd9b7d3c" />
 
 
 
