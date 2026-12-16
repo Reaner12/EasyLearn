@@ -8,6 +8,8 @@ EDUFLOW ialah aplikasi-GAMES untuk membantu hidup mahasiswa yang sudah menyedihk
 <br>
 <br>
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/09894cb1-6bd6-4558-9c4a-64287923c21d" />
+<br>
+<br>
 
 Currently in ALPHA-00Vrgl, Web ini mempunyai fitur:
 
@@ -38,9 +40,13 @@ Why is this relevant?
 
 - Menggabungkan beberapa fitur aplikasi lain (seperti Calender, Google Classroom) dan menjadikannya 1 aplikasi dengan tujuan mempermudah mahasiswa, serta penggunaan yang lebih efisien
 
-(DATA TAMBAHAN)
+Semua ini berusulan dari riset:
 Penelitian yang diterbitkan dalam Journal of Institutional Research South East Asia (JIRSEA) menemukan bahwa 36,7% mahasiswa mengakui prestasi akademik mereka terganggu secara signifikan akibat perencanaan waktu yang buruk.
 JIRSEA_v23_n01_Article06.pdf https://share.google/h55IsGxBOf6uYeScD
+<br>
+<br>
+<br>
 
+Dengan ini semoga hidup Kemahasiswaan akan menjadi sedikit lebih ringan...
 
 # Aplikasi untuk (ganti) 
