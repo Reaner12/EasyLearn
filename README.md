@@ -1,7 +1,44 @@
 # EduFlow
+
+<img width="600" height="600" alt="Artboard 1" src="https://github.com/user-attachments/assets/33ede328-1afe-44d0-ab80-fb635a771b73" />
+
+
 EDUFLOW ialah aplikasi-GAMES untuk membantu hidup mahasiswa yang sudah menyedihkan menjadi lebih menyenangkan (sedikit)
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/09894cb1-6bd6-4558-9c4a-64287923c21d" />
 
+Currently in ALPHA-00Vrgl, Web ini mempunyai fitur:
+
+(College Schedule)
+Calender untuk melihat & membuat jadwal Kuliah setiap minggu (Mata Kuliah, Jadwal kegiatan seperti belajar acara dll, dapat mengindentifikasi jika ada jadwal yang bentrok
+
+(WorkList) 
+Dapat membuat List untuk tugas mata kuliah dan mendapatkan notifikasi 3 hari sebelum deadline tugas
+
+<img width="800" height="355" alt="DEMO-1" src="https://github.com/user-attachments/assets/706df7c9-f66b-435d-b394-becc06c486b7" />
+
+(Students Tool Recomendation) 
+Rekomendasi alat untuk kebutuhan belajar mahasiswa 
+
+(Connect with Other User) 
+Menghubungkan user dengan user lainnya, user yang telah terhubung dapat meng-share tugas antar user yang berbeda kelas sehingga dapat mendapat ilmu lebih banyak dan luas
+
+(Other Features)
+Menambahkan Fitur Lain seperti mode gelap (dark mode), Menyesuaikan Notifikasi (dapat mematikan dan menyalakan Notifikasi seperti notifikasi pertemanan, Notifikasi Deadline, Notifikasi share tugas)
+
+<img width="360" height="360" alt="HAPPY-AGUMON" src="https://github.com/user-attachments/assets/527e7848-f291-4502-9138-3d0269dc2401" />  <img width="360" height="360" alt="TALK-AGUMON" src="https://github.com/user-attachments/assets/40655811-e70c-4956-9ae5-b0d5bd9b7d3c" />
+
+
+
+Why is this relevant?
+
+- Mahasiswa terkadang suka lupa jika memiliki kegiatan, acara, atau janji yang bentrok dengan jadwal kuliah atau kegiatan lainnya 
+
+- Menggabungkan beberapa fitur aplikasi lain (seperti Calender, Google Classroom) dan menjadikannya 1 aplikasi dengan tujuan mempermudah mahasiswa, serta penggunaan yang lebih efisien
+
+(DATA TAMBAHAN)
+Penelitian yang diterbitkan dalam Journal of Institutional Research South East Asia (JIRSEA) menemukan bahwa 36,7% mahasiswa mengakui prestasi akademik mereka terganggu secara signifikan akibat perencanaan waktu yang buruk.
+JIRSEA_v23_n01_Article06.pdf https://share.google/h55IsGxBOf6uYeScD
 
 
 # Aplikasi untuk (ganti) 
