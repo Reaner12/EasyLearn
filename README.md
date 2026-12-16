@@ -1,6 +1,6 @@
 # EduFlow
 
-<img width="600" height="600" alt="Artboard 1" src="https://github.com/user-attachments/assets/33ede328-1afe-44d0-ab80-fb635a771b73" />
+<img alt="Artboard 1" src="https://github.com/user-attachments/assets/33ede328-1afe-44d0-ab80-fb635a771b73" />
 
 
 EDUFLOW ialah aplikasi-GAMES untuk membantu hidup mahasiswa yang sudah menyedihkan menjadi lebih menyenangkan (sedikit)
@@ -26,7 +26,7 @@ Menghubungkan user dengan user lainnya, user yang telah terhubung dapat meng-sha
 (Other Features)
 Menambahkan Fitur Lain seperti mode gelap (dark mode), Menyesuaikan Notifikasi (dapat mematikan dan menyalakan Notifikasi seperti notifikasi pertemanan, Notifikasi Deadline, Notifikasi share tugas)
 
-<img width="360" height="360" alt="HAPPY-AGUMON" src="https://github.com/user-attachments/assets/527e7848-f291-4502-9138-3d0269dc2401" />  <img width="360" height="360" alt="TALK-AGUMON" src="https://github.com/user-attachments/assets/40655811-e70c-4956-9ae5-b0d5bd9b7d3c" />
+<img alt="HAPPY-AGUMON" src="https://github.com/user-attachments/assets/527e7848-f291-4502-9138-3d0269dc2401" />  <img alt="TALK-AGUMON" src="https://github.com/user-attachments/assets/40655811-e70c-4956-9ae5-b0d5bd9b7d3c" />
 
 
 
