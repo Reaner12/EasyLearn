@@ -1,6 +1,6 @@
 # EduFlow
 
-<img alt="Artboard 1" src="https://github.com/user-attachments/assets/33ede328-1afe-44d0-ab80-fb635a771b73" />
+<img width='360' height='360' alt="Artboard 1" src="https://github.com/user-attachments/assets/33ede328-1afe-44d0-ab80-fb635a771b73" />
 
 
 EDUFLOW ialah aplikasi-GAMES untuk membantu hidup mahasiswa yang sudah menyedihkan menjadi lebih menyenangkan (sedikit)
